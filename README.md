@@ -13,7 +13,6 @@ struct Buku {
 };
 
 int main() {
-    
     Buku daftarBuku[5];
     int jumlah;
 
@@ -24,11 +23,7 @@ int main() {
         cout << "Jumlah tidak valid! Harap masukkan angka 1 hingga 5." << endl;
         return 1; 
     }
-
-
     cin.ignore();
-
-    
     for (int i = 0; i < jumlah; i++) {
         cout << "\nData Buku ke-" << (i + 1) << endl;
         cout << "Judul      : ";
@@ -83,7 +78,6 @@ int main() {
 
     cout << "\nRata-rata nilai buku = "
          << rataRata << endl;
-         
            
     int cariTahun;
     bool ditemukan = false;
